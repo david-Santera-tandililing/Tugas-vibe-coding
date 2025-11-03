@@ -1,0 +1,304 @@
+/* --- Pastel Color Palette inspired by MU --- */
+:root {
+    /* Soft Red: Gentle nod to the primary MU color */
+    --soft-red: #E08888; 
+    /* Pastel Cream/Off-White: Base and main light color */
+    --pastel-cream: #FFF8E1; 
+    /* Soft Black/Dark Grey: For text, softer than pure black */
+    --soft-black: #333333; 
+    /* Light Grey/Off-White: For headers and dividers */
+    --light-grey: #F5F5F5; 
+    /* Accent Blue: A soft secondary colour, tying back to the club's history */
+    --accent-blue: #A9D1F5; 
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--soft-black);
+    background-color: var(--pastel-cream);
+    padding-top: 70px; /* Space for the fixed header */
+}
+
+a {
+    text-decoration: none;
+    color: var(--soft-black);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--soft-red);
+}
+
+/* --- Header & Navigation --- */
+.main-header {
+    background-color: var(--light-grey);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo h1 {
+    font-size: 1.6em;
+    color: var(--soft-red);
+    font-weight: 700;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 25px;
+}
+
+.main-nav ul li a {
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.cart-btn {
+    background-color: var(--soft-red);
+    color: white !important;
+    padding: 8px 15px !important;
+    border-radius: 20px;
+    font-weight: 600 !important;
+}
+
+.cart-btn:hover {
+    background-color: #C07070; 
+}
+
+/* --- Utility & CTA Buttons --- */
+section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+h2, h3 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.cta-button {
+    background-color: var(--soft-red);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.05em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 15px;
+}
+
+.cta-button:hover {
+    background-color: #C07070;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background-color: var(--accent-blue);
+}
+
+.secondary-btn:hover {
+    background-color: #8EBADF;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: var(--accent-blue);
+    color: white;
+    padding: 120px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85vh;
+}
+
+.hero-content {
+    max-width: 50%;
+    text-align: left;
+}
+
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    font-weight: 300;
+}
+
+.hero-image-container {
+    width: 40%;
+    max-width: 400px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* --- Featured Products --- */
+.featured-products {
+    background-color: white;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product-card {
+    background-color: var(--pastel-cream);
+    border: 1px solid var(--light-grey);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-image-placeholder {
+    width: 100%;
+    height: 250px;
+    background-color: var(--light-grey);
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-card h4 {
+    color: var(--soft-black);
+    margin-bottom: 5px;
+}
+
+.product-card .price {
+    color: var(--soft-red);
+    font-size: 1.2em;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+    background-color: var(--soft-black);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: 600;
+}
+
+.add-to-cart-btn:hover {
+    background-color: var(--soft-red);
+}
+
+/* --- About Section --- */
+.about-us {
+    background-color: var(--light-grey);
+    padding: 60px 5%;
+}
+
+.about-us p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    font-size: 1.1em;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--soft-black);
+    color: var(--pastel-cream);
+    padding: 20px 5%;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-footer a {
+    color: var(--pastel-cream);
+    font-weight: 500;
+}
+
+.main-footer a:hover {
+    color: var(--soft-red);
+}
+
+/* Simple Responsiveness */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+    }
+    .hero-content, .hero-image-container {
+        max-width: 100%;
+        width: 100%;
+    }
+    .hero-image-container {
+        margin-top: 40px;
+    }
+    .hero-content h2 {
+        font-size: 2.5em;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav { display: none; /* Hide nav for mobile simplicity */ }
+    .main-header { justify-content: center; }
+    
+    .product-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
